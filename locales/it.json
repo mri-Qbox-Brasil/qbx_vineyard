@@ -4,19 +4,19 @@
     },
     "progress": {
         "pick_grapes": "Raccogliendo l'uva ..",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "process_wine": "Producendo il vino",
+        "process_juice": "Producendo il succo d'uva"
     },
     "task": {
         "start_task": "[E] Per Cominciare",
-        "vineyard_processing": "[E] Vineyard Processing",
+        "vineyard_processing": "[E] Lavora l'uva",
         "cancel_task": "Hai cancellato il compito"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "Lavorazione dell'uva",
+        "process_wine_title": "Produci vino",
+        "process_juice_title": "Produci succo d'uva",
+        "wine_items_needed": "Oggetto richiesto: Succo d'uva\nQuantità necessaria: %s",
+        "juice_items_needed": "Oggetto richiesto: Uva\nQuantità necessaria: %s"
     }
 }

@@ -4,19 +4,19 @@
     },
     "progress": {
         "pick_grapes": "Druiven plukken ..",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "process_wine": "Wijn maken",
+        "process_juice": "Druivensap maken"
     },
     "task": {
         "start_task": "[E] Beginnen",
-        "vineyard_processing": "[E] Vineyard Processing",
+        "vineyard_processing": "[E] Druiven verwerken",
         "cancel_task": "Je hebt de taak geannuleerd"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "Druivenverwerking",
+        "process_wine_title": "Wijn maken",
+        "process_juice_title": "Druivensap maken",
+        "wine_items_needed": "Benodigd item: Druivensap\nBenodigd aantal: %s",
+        "juice_items_needed": "Benodigd item: Druiven\nBenodigd aantal: %s"
     }
 }

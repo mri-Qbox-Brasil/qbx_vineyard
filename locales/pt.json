@@ -13,7 +13,7 @@
         "cancel_task": "Cancelaste a tarefa"
     },
     "menu": {
-        "title": "Vineyard Processing",
+        "title": "Processamento de Uvas",
         "process_wine_title": "Processar Vinho",
         "process_juice_title": "Processar Sumo de Uva",
         "wine_items_needed": "Item Necessário: Sumo de Uva\nMontante Necessário: %s",

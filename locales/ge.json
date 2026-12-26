@@ -4,19 +4,19 @@
     },
     "progress": {
         "pick_grapes": "ყურძნის კრეფა ..",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "process_wine": "ღვინის დაყენება",
+        "process_juice": "ყურძნის წვენის დამზადება"
     },
     "task": {
         "start_task": "[E] Დაწყება",
-        "vineyard_processing": "[E] Vineyard Processing",
+        "vineyard_processing": "[E] ყურძნის გადამუშავება",
         "cancel_task": "თქვენ გააუქმეთ დავალება"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "ყურძნის გადამუშავება",
+        "process_wine_title": "ღვინის დაყენება",
+        "process_juice_title": "ყურძნის წვენის დამზადება",
+        "wine_items_needed": "საჭირო ნივთი: ყურძნის წვენი\nსაჭირო რაოდენობა: %s",
+        "juice_items_needed": "საჭირო ნივთი: ყურძენი\nსაჭირო რაოდენობა: %s"
     }
 }
