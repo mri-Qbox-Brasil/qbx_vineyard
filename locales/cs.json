@@ -4,19 +4,19 @@
     },
     "progress": {
         "pick_grapes": "Sbírání hroznů...",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "process_wine": "Výroba vína",
+        "process_juice": "Výroba hroznové šťávy"
     },
     "task": {
         "start_task": "[E] Zahájit",
-        "vineyard_processing": "[E] Vineyard Processing",
+        "vineyard_processing": "[E] Zpracování hroznů",
         "cancel_task": "Zrušili jste úkol"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "Zpracování hroznů",
+        "process_wine_title": "Vyrobit víno",
+        "process_juice_title": "Vyrobit hroznovou šťávu",
+        "wine_items_needed": "Potřebný předmět: Hroznová šťáva\nPotřebné množství: %s",
+        "juice_items_needed": "Potřebný předmět: Hrozny\nPotřebné množství: %s"
     }
 }
