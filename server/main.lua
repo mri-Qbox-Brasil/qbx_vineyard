@@ -25,6 +25,8 @@ local function startProcessing(source, item, requirement, reward)
     if not exports.ox_inventory:RemoveItem(source, item, requirement) then return false end
 
     processing[source] = {
+        item = item,
+        amount = requirement,
         reward = reward,
         earliestCompletion = GetGameTimer() + 5000,
         expiresAt = GetGameTimer() + 30000,
@@ -75,7 +77,11 @@ RegisterNetEvent('qbx_vineyard:server:receiveGrapeJuice', function()
 end)
 
 RegisterNetEvent('qbx_vineyard:server:cancelProcessing', function()
+    local session = processing[source]
+    if not session then return end
+
     processing[source] = nil
+    exports.ox_inventory:AddItem(source, session.item, session.amount)
 end)
 
 AddEventHandler('playerDropped', function()

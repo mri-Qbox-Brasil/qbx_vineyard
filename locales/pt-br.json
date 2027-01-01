@@ -1,22 +1,22 @@
 {
     "error": {
-        "invalid_items": "You do not have the correct items!"
+        "invalid_items": "Você não tem os itens corretos!"
     },
     "progress": {
-        "pick_grapes": "Picking Grapes ..",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "pick_grapes": "Colhendo uvas ..",
+        "process_wine": "Produzindo vinho",
+        "process_juice": "Produzindo suco de uva"
     },
     "task": {
-        "start_task": "[E] To Start",
-        "vineyard_processing": "[E] Vineyard Processing",
-        "cancel_task": "You have cancelled the task"
+        "start_task": "[E] Para começar",
+        "vineyard_processing": "[E] Processar uvas",
+        "cancel_task": "Você cancelou a tarefa"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "Processamento de uvas",
+        "process_wine_title": "Produzir vinho",
+        "process_juice_title": "Produzir suco de uva",
+        "wine_items_needed": "Item necessário: Suco de uva\nQuantidade necessária: %s",
+        "juice_items_needed": "Item necessário: Uva\nQuantidade necessária: %s"
     }
 }

@@ -4,19 +4,19 @@
     },
     "progress": {
         "pick_grapes": "Kerätään rypäleitä ..",
-        "process_wine": "Processing Wine",
-        "process_juice": "Processing Grape Juice"
+        "process_wine": "Valmistetaan viiniä",
+        "process_juice": "Valmistetaan rypälemehua"
     },
     "task": {
         "start_task": "Paina [E] aloittaaksesi",
-        "vineyard_processing": "[E] Vineyard Processing",
+        "vineyard_processing": "[E] Käsittele rypäleitä",
         "cancel_task": "Olet peruuttanut tehtävän!"
     },
     "menu": {
-        "title": "Vineyard Processing",
-        "process_wine_title": "Process Wine",
-        "process_juice_title": "Process Grape Juice",
-        "wine_items_needed": "Required Item: Grape Juice\nAmount Needed: %s",
-        "juice_items_needed": "Required Item: Grape\nAmount Needed: %s"
+        "title": "Rypäleiden käsittely",
+        "process_wine_title": "Valmista viiniä",
+        "process_juice_title": "Valmista rypälemehua",
+        "wine_items_needed": "Tarvittava esine: Rypälemehu\nTarvittava määrä: %s",
+        "juice_items_needed": "Tarvittava esine: Rypäleet\nTarvittava määrä: %s"
     }
 }
